@@ -1,0 +1,20 @@
+== A) RESULTS TABLOSU ==
+Dosya: C:\Users\ozlum\OneDrive\Desktop\PDC2025\results\analysis\failure_atlas\tables\metrics_latest_deduplicated.csv
+Konfigurasyon sayisi (noisy + noisy_preclassified ikisi de var): 96
+Durumu (ok/fail) ayni olan: 96 / 96
+Ikisi de tamamlanan cift: 74 | 7 cikti degerinin (5 metrik + yer + gecis) hepsi birebir ayni olan: 74
+
+== B) EGITIM LOGLARI (.xes) ==
+Bulunan pdc2025_*.xes konfigurasyonu: 96 | (konfigurasyon basina dosya sayisi dagilimi: {3: 96})
+..00, ..10 ve ..11 uclusu bulunan konfigurasyon: 96
+..10 ve ..11 dosyalari bayt bayt ayni: 0 / 96
+..10 ve ..11 olay dizileri (her izin etkinlik sirasi) ayni: 96 / 96
+..00 (temiz) ve ..11 olay dizileri ayni: 0 / 96  (0 beklenir: ..11 gurultulu)
+..00 ile ..10 arasinda farkli iz orani (ortalama): %98.9  (gurultu orani ~%20 beklenir)
+pdc:isPos iz ozniteligi bulunan konfigurasyon: ..11'de 96 / 96 | ..10'da 0 / 96
+..11 loglarinda toplam isPos=true iz: 1920 | isPos=false iz: 1920  (konfigurasyon basina 20 + 20 beklenir)
+Ornek konfigurasyonlar (konf., iz sayisi ..10, iz sayisi ..11, ..11'de isPos'lu iz): [('000000', 1000, 1000, 40), ('000001', 1000, 1000, 40)]
+
+SONUC: ..11 = ..10 ile ayni olay dizileri + ek olarak pdc:isPos iz etiketleri. Inductive Miner bu etiketleri kullanmadigi icin iki kosul ayni modeli uretir.
+
+== BITTI ==

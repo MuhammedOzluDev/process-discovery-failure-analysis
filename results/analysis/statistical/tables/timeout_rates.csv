@@ -1,0 +1,17 @@
+construct,level,n_total,n_timeout,rate
+A_long_term_dep,0,144,27,0.1875
+A_long_term_dep,1,144,24,0.1667
+B_loop,0,96,42,0.4375
+B_loop,1,96,3,0.0312
+B_loop,2,96,6,0.0625
+C_or_construct,0,144,22,0.1528
+C_or_construct,1,144,29,0.2014
+D_routing_invisible,0,144,30,0.2083
+D_routing_invisible,1,144,21,0.1458
+E_optional_tasks,0,144,27,0.1875
+E_optional_tasks,1,144,24,0.1667
+F_duplicate_tasks,0,144,20,0.1389
+F_duplicate_tasks,1,144,31,0.2153
+noise_status,clean,96,7,0.0729
+noise_status,noisy,96,22,0.2292
+noise_status,noisy_preclassified,96,22,0.2292

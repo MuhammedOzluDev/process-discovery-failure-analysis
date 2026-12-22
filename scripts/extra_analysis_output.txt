@@ -1,0 +1,111 @@
+Dosya: results\analysis\failure_atlas\tables\metrics_latest_deduplicated.csv
+Satir sayisi (ham): 288
+Sutunlar: ['_filename', 'algorithm', 'attempt_number', 'config', 'noise_status', 'metric_mode', 'status', 'error', 'timeout', 'completed', 'fitness', 'precision', 'generalization', 'simplicity', 'f1', 'runtime_discovery', 'runtime_conformance', 'time_fitness', 'time_precision', 'time_generalization', 'time_simplicity', 'discovered_places', 'discovered_transitions', 'A_long_term_dep', 'B_loop', 'C_or_construct', 'D_routing_invisible', 'E_optional_tasks', 'F_duplicate_tasks']
+Status degerleri: {'ok': 237, 'fail': 51}
+
+== 0. DOGRULAMA ==
+Tekrarsiz cift: 288 (makale: 288) | tamamlanan: 237 (makale: 237) | timeout: 51 (makale: 51)
+Farkli konfigurasyon sayisi: 96 (makale: 96)
+Gurultu etiketleri: {'clean': 96, 'noisy': 96, 'noisy_preclassified': 96}
+Yapi omnibus testlerinde BH sonrasi anlamli kombinasyon: 12 (makale: 12)
+   A_long_term  f1             H=   17.33 p_BH=<0.001 eps2=0.069
+   A_long_term  generalization H=   23.85 p_BH=<0.001 eps2=0.097
+   A_long_term  precision      H=   17.11 p_BH=<0.001 eps2=0.069
+   B_loop       f1             H=  124.40 p_BH=<0.001 eps2=0.523
+   B_loop       precision      H=  124.36 p_BH=<0.001 eps2=0.523
+   B_loop       simplicity     H=  122.80 p_BH=<0.001 eps2=0.516
+   C_or         f1             H=   15.44 p_BH=<0.001 eps2=0.061
+   C_or         generalization H=   12.55 p_BH=0.001 eps2=0.049
+   C_or         precision      H=   15.56 p_BH=<0.001 eps2=0.062
+   F_duplicate  f1             H=    8.79 p_BH=0.005 eps2=0.033
+   F_duplicate  precision      H=    8.93 p_BH=0.004 eps2=0.034
+   F_duplicate  simplicity     H=   14.51 p_BH=<0.001 eps2=0.058
+
+== 1. TUM TEST AILELERINE TEK BH DUZELTMESI (30 yapi + 5 gurultu + 7 timeout = 42 test) ==
+Makaledeki yaklasimla anlamli: 16 test | tek BH (42 test) ile anlamli: 16 test
+Anlamlilik karari degisen test YOK.
+Gurultu ve timeout ailelerinin tek-BH sonuclari:
+   noise x fitness                  ham p=0.547  tek-BH p=0.604  anlamli=hayir
+   noise x precision                ham p=0.130  tek-BH p=0.240  anlamli=hayir
+   noise x generalization           ham p=<0.001  tek-BH p=<0.001  anlamli=evet
+   noise x simplicity               ham p=<0.001  tek-BH p=<0.001  anlamli=evet
+   noise x f1                       ham p=0.131  tek-BH p=0.240  anlamli=hayir
+   timeout x A_long_term            ham p=0.643  tek-BH p=0.675  anlamli=hayir
+   timeout x B_loop                 ham p=<0.001  tek-BH p=<0.001  anlamli=evet
+   timeout x C_or                   ham p=0.280  tek-BH p=0.356  anlamli=hayir
+   timeout x D_routing              ham p=0.165  tek-BH p=0.250  anlamli=hayir
+   timeout x E_optional             ham p=0.643  tek-BH p=0.675  anlamli=hayir
+   timeout x F_duplicate            ham p=0.090  tek-BH p=0.198  anlamli=hayir
+   timeout x noise                  ham p=0.005  tek-BH p=0.012  anlamli=evet
+
+== 2. GURULTU KOSULLARI: IKILI KARSILASTIRMALAR ==
+Bagimsiz Mann-Whitney U (BH: 15 test uzerinden) ve eslestirilmis Wilcoxon (konfigurasyon bazinda, BH: 15 test):
+   clean vs noisy                     fitness        medyan 1.000 vs 1.000 | MWU p_BH=0.417 r=-0.01 | Wilcoxon (n=67) p_BH=0.317
+   clean vs noisy                     precision      medyan 0.546 vs 0.599 | MWU p_BH=0.162 r=+0.16 | Wilcoxon (n=67) p_BH=0.008
+   clean vs noisy                     generalization medyan 0.939 vs 0.932 | MWU p_BH=<0.001 r=-0.50 | Wilcoxon (n=67) p_BH=<0.001
+   clean vs noisy                     simplicity     medyan 0.532 vs 0.463 | MWU p_BH=<0.001 r=-0.63 | Wilcoxon (n=67) p_BH=<0.001
+   clean vs noisy                     f1             medyan 0.706 vs 0.749 | MWU p_BH=0.162 r=+0.16 | Wilcoxon (n=67) p_BH=0.002
+   clean vs noisy_preclassified       fitness        medyan 1.000 vs 1.000 | MWU p_BH=0.417 r=-0.01 | Wilcoxon (n=67) p_BH=0.317
+   clean vs noisy_preclassified       precision      medyan 0.546 vs 0.599 | MWU p_BH=0.162 r=+0.16 | Wilcoxon (n=67) p_BH=0.008
+   clean vs noisy_preclassified       generalization medyan 0.939 vs 0.932 | MWU p_BH=<0.001 r=-0.50 | Wilcoxon (n=67) p_BH=<0.001
+   clean vs noisy_preclassified       simplicity     medyan 0.532 vs 0.463 | MWU p_BH=<0.001 r=-0.63 | Wilcoxon (n=67) p_BH=<0.001
+   clean vs noisy_preclassified       f1             medyan 0.706 vs 0.749 | MWU p_BH=0.162 r=+0.16 | Wilcoxon (n=67) p_BH=0.002
+   noisy vs noisy_preclassified       fitness        medyan 1.000 vs 1.000 | MWU p_BH=1.000 r=+0.00 | Wilcoxon (n=74) p_BH=  n/a 
+   noisy vs noisy_preclassified       precision      medyan 0.599 vs 0.599 | MWU p_BH=1.000 r=+0.00 | Wilcoxon (n=74) p_BH=  n/a 
+   noisy vs noisy_preclassified       generalization medyan 0.932 vs 0.932 | MWU p_BH=1.000 r=+0.00 | Wilcoxon (n=74) p_BH=  n/a 
+   noisy vs noisy_preclassified       simplicity     medyan 0.463 vs 0.463 | MWU p_BH=1.000 r=+0.00 | Wilcoxon (n=74) p_BH=  n/a 
+   noisy vs noisy_preclassified       f1             medyan 0.749 vs 0.749 | MWU p_BH=1.000 r=+0.00 | Wilcoxon (n=74) p_BH=  n/a 
+Timeout icin ikili ki-kare (BH: 3 test):
+   clean vs noisy                     timeout orani %7.29 vs %22.92 | ham p=0.003 BH p=0.004
+   clean vs noisy_preclassified       timeout orani %7.29 vs %22.92 | ham p=0.003 BH p=0.004
+   noisy vs noisy_preclassified       timeout orani %22.92 vs %22.92 | ham p=1.000 BH p=1.000
+
+== 3. TEKRARLI YAPI: KONFIGURASYON DUZEYINDE ANALIZ (gurultu kosullari uzerinden ortalama) ==
+Konfigurasyon sayisi (en az bir tamamlanmis kosulu olan): 96
+Konfigurasyon duzeyinde BH sonrasi anlamli: 9 kombinasyon (gozlem duzeyinde: 12)
+   A_long_term  f1             gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=0.016 eps2=0.073 -> ANLAMLI
+   A_long_term  generalization gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=0.011 eps2=0.093 -> ANLAMLI
+   A_long_term  precision      gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=0.016 eps2=0.073 -> ANLAMLI
+   B_loop       f1             gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=<0.001 eps2=0.657 -> ANLAMLI
+   B_loop       precision      gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=<0.001 eps2=0.657 -> ANLAMLI
+   B_loop       simplicity     gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=<0.001 eps2=0.664 -> ANLAMLI
+   C_or         f1             gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=0.062 eps2=0.034 -> degil
+   C_or         generalization gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=0.090 eps2=0.039 -> degil
+   C_or         precision      gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=0.064 eps2=0.033 -> degil
+   F_duplicate  f1             gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=0.036 eps2=0.049 -> ANLAMLI
+   F_duplicate  precision      gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=0.035 eps2=0.049 -> ANLAMLI
+   F_duplicate  simplicity     gozlem duzeyinde=anlamli  | konf. duzeyinde p_BH=0.018 eps2=0.070 -> ANLAMLI
+
+== 4. TIMEOUT DUYARLILIK ANALIZI ==
+(a) Uc gurultu kosulunda da tamamlanan konfigurasyonlar:
+   Uc kosulda da tamamlanan konfigurasyon: 67 / 96 | gozlem: 201
+   Loop duzeylerine gore konfigurasyon sayisi: {0: 11, 1: 30, 2: 26}
+   Anlamli kombinasyon: 14 (orijinal: 12)
+   A_long_term  f1             p_BH=<0.001 eps2=0.068 -> korunuyor
+   A_long_term  generalization p_BH=<0.001 eps2=0.124 -> korunuyor
+   A_long_term  precision      p_BH=<0.001 eps2=0.067 -> korunuyor
+   B_loop       f1             p_BH=<0.001 eps2=0.407 -> korunuyor
+   B_loop       precision      p_BH=<0.001 eps2=0.407 -> korunuyor
+   B_loop       simplicity     p_BH=<0.001 eps2=0.392 -> korunuyor
+   C_or         f1             p_BH=<0.001 eps2=0.104 -> korunuyor
+   C_or         generalization p_BH=0.002 eps2=0.052 -> korunuyor
+   C_or         precision      p_BH=<0.001 eps2=0.105 -> korunuyor
+   F_duplicate  f1             p_BH=0.019 eps2=0.026 -> korunuyor
+   F_duplicate  precision      p_BH=0.017 eps2=0.027 -> korunuyor
+   F_duplicate  simplicity     p_BH=<0.001 eps2=0.067 -> korunuyor
+(b) Timeout'lari en kotu / en iyi deger olarak atama (sinir analizi; 288 gozlemin tamami):
+   Atama = metrik minimumu: anlamli 9 | atama = metrik maksimumu: anlamli 13
+   A_long_term  f1             min: p_BH=0.014 | max: p_BH=0.002 -> her iki uc durumda da korunuyor
+   A_long_term  generalization min: p_BH=0.002 | max: p_BH=<0.001 -> her iki uc durumda da korunuyor
+   A_long_term  precision      min: p_BH=0.015 | max: p_BH=0.002 -> her iki uc durumda da korunuyor
+   B_loop       f1             min: p_BH=0.115 | max: p_BH=<0.001 -> SONUC TIMEOUT VARSAYIMINA BAGLI
+   B_loop       precision      min: p_BH=0.113 | max: p_BH=<0.001 -> SONUC TIMEOUT VARSAYIMINA BAGLI
+   B_loop       simplicity     min: p_BH=0.094 | max: p_BH=<0.001 -> SONUC TIMEOUT VARSAYIMINA BAGLI
+   C_or         f1             min: p_BH=0.001 | max: p_BH=0.026 -> her iki uc durumda da korunuyor
+   C_or         generalization min: p_BH=0.002 | max: p_BH=0.075 -> SONUC TIMEOUT VARSAYIMINA BAGLI
+   C_or         precision      min: p_BH=0.001 | max: p_BH=0.026 -> her iki uc durumda da korunuyor
+   F_duplicate  f1             min: p_BH=0.282 | max: p_BH=0.003 -> SONUC TIMEOUT VARSAYIMINA BAGLI
+   F_duplicate  precision      min: p_BH=0.277 | max: p_BH=0.003 -> SONUC TIMEOUT VARSAYIMINA BAGLI
+   F_duplicate  simplicity     min: p_BH=0.094 | max: p_BH=<0.001 -> SONUC TIMEOUT VARSAYIMINA BAGLI
+
+== BITTI ==

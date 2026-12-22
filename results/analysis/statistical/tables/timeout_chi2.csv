@@ -1,0 +1,8 @@
+construct,chi2,dof,p_value,significant
+A_long_term_dep,0.095309,1,0.757533,False
+B_loop,67.335815,2,0.0,True
+C_or_construct,0.857781,1,0.35436,False
+D_routing_invisible,1.524944,1,0.216873,False
+E_optional_tasks,0.095309,1,0.757533,False
+F_duplicate_tasks,2.382725,1,0.122683,False
+noise_status,10.722264,2,0.004696,True

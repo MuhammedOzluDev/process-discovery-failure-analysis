@@ -1,0 +1,18 @@
+Konfigurasyon sayisi: 96
+  ..00: ortalama farkli directly-follows cifti: 331.58
+  ..10: ortalama farkli directly-follows cifti: 439.08
+  ..11: ortalama farkli directly-follows cifti: 439.08
+  ..10 > ..00 olan konfigurasyon: 96, ..10 < ..00 olan: 0  (gurultulu logda 'daha fazla' beklenir)
+
+  ..00: ortalama farkli iz varyanti: 691.57
+  ..10: ortalama farkli iz varyanti: 754.70
+  ..11: ortalama farkli iz varyanti: 754.70
+  ..10 > ..00 olan konfigurasyon: 93, ..10 < ..00 olan: 2  (gurultulu logda 'daha fazla' beklenir)
+
+  ..00: ortalama ortalama iz uzunlugu: 18.52
+  ..10: ortalama ortalama iz uzunlugu: 18.55
+  ..11: ortalama ortalama iz uzunlugu: 18.55
+  ..10 > ..00 olan konfigurasyon: 51, ..10 < ..00 olan: 45  (gurultulu logda 'daha fazla' beklenir)
+
+YORUM: ..10/..11 icin directly-follows cifti ve iz varyanti ..00'dan sistematik olarak FAZLAYSA, ..10/..11 gurultuludur ve ..00 gurultusuzdur.
+Tersi cikarsa (..00 daha fazla), etiketler ters olabilir: bu durumda sonucu bana gonderin.

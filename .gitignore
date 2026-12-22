@@ -1,0 +1,37 @@
+﻿# Dataset and benchmark files
+data/
+*.xes
+*.xes.gz
+
+# Generated discovered models
+results/discovered_models/
+
+# Logs and archived experimental outputs
+results/logs/
+results/_archive/
+
+# Python environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Unnecessary installer
+get-pip.py

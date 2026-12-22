@@ -1,0 +1,31 @@
+construct,label,metric,test,n_groups,n_total,statistic,p_raw,effect_name,effect,significant_raw,p_bh,significant_bh
+A_long_term_dep,A – Long-term dependencies,fitness,Kruskal-Wallis H,2,237,1.958298,0.161695,epsilon_squared,0.004078,False,0.193925,False
+B_loop,B – Loop (0=none/1=simple/2=complex),fitness,Kruskal-Wallis H,3,237,3.280567,0.193925,epsilon_squared,0.005473,False,0.193925,False
+C_or_construct,C – OR construct,fitness,Kruskal-Wallis H,2,237,1.893268,0.168834,epsilon_squared,0.003801,False,0.193925,False
+D_routing_invisible,D – Routing / invisible transitions,fitness,Kruskal-Wallis H,2,237,1.861546,0.172446,epsilon_squared,0.003666,False,0.193925,False
+E_optional_tasks,E – Optional tasks,fitness,Kruskal-Wallis H,2,237,1.958298,0.161695,epsilon_squared,0.004078,False,0.193925,False
+F_duplicate_tasks,F – Duplicate tasks,fitness,Kruskal-Wallis H,2,237,2.204029,0.137651,epsilon_squared,0.005124,False,0.193925,False
+A_long_term_dep,A – Long-term dependencies,precision,Kruskal-Wallis H,2,237,17.107217,3.5e-05,epsilon_squared,0.068541,True,0.000105,True
+B_loop,B – Loop (0=none/1=simple/2=complex),precision,Kruskal-Wallis H,3,237,124.362865,0.0,epsilon_squared,0.522918,True,0.0,True
+C_or_construct,C – OR construct,precision,Kruskal-Wallis H,2,237,15.564116,8e-05,epsilon_squared,0.061975,True,0.00016,True
+D_routing_invisible,D – Routing / invisible transitions,precision,Kruskal-Wallis H,2,237,1.273098,0.259186,epsilon_squared,0.001162,False,0.307932,False
+E_optional_tasks,E – Optional tasks,precision,Kruskal-Wallis H,2,237,1.039526,0.307932,epsilon_squared,0.000168,False,0.307932,False
+F_duplicate_tasks,F – Duplicate tasks,precision,Kruskal-Wallis H,2,237,8.926865,0.00281,epsilon_squared,0.033731,True,0.004215,True
+A_long_term_dep,A – Long-term dependencies,generalization,Kruskal-Wallis H,2,237,23.849567,1e-06,epsilon_squared,0.097232,True,6e-06,True
+B_loop,B – Loop (0=none/1=simple/2=complex),generalization,Kruskal-Wallis H,3,237,2.297772,0.31699,epsilon_squared,0.001273,False,0.380388,False
+C_or_construct,C – OR construct,generalization,Kruskal-Wallis H,2,237,12.55393,0.000395,epsilon_squared,0.049166,True,0.001185,True
+D_routing_invisible,D – Routing / invisible transitions,generalization,Kruskal-Wallis H,2,237,4.430521,0.035302,epsilon_squared,0.014598,True,0.070604,False
+E_optional_tasks,E – Optional tasks,generalization,Kruskal-Wallis H,2,237,0.003677,0.951644,epsilon_squared,-0.00424,False,0.951644,False
+F_duplicate_tasks,F – Duplicate tasks,generalization,Kruskal-Wallis H,2,237,2.3377,0.126276,epsilon_squared,0.005692,False,0.189414,False
+A_long_term_dep,A – Long-term dependencies,simplicity,Kruskal-Wallis H,2,237,0.454941,0.499998,epsilon_squared,-0.002319,False,0.599998,False
+B_loop,B – Loop (0=none/1=simple/2=complex),simplicity,Kruskal-Wallis H,3,237,122.798336,0.0,epsilon_squared,0.516232,True,0.0,True
+C_or_construct,C – OR construct,simplicity,Kruskal-Wallis H,2,237,2.590462,0.107509,epsilon_squared,0.006768,False,0.161264,False
+D_routing_invisible,D – Routing / invisible transitions,simplicity,Kruskal-Wallis H,2,237,3.691427,0.054693,epsilon_squared,0.011453,False,0.109386,False
+E_optional_tasks,E – Optional tasks,simplicity,Kruskal-Wallis H,2,237,0.087044,0.76797,epsilon_squared,-0.003885,False,0.76797,False
+F_duplicate_tasks,F – Duplicate tasks,simplicity,Kruskal-Wallis H,2,237,14.514595,0.000139,epsilon_squared,0.057509,True,0.000417,True
+A_long_term_dep,A – Long-term dependencies,f1,Kruskal-Wallis H,2,237,17.327395,3.1e-05,epsilon_squared,0.069478,True,9.3e-05,True
+B_loop,B – Loop (0=none/1=simple/2=complex),f1,Kruskal-Wallis H,3,237,124.399318,0.0,epsilon_squared,0.523074,True,0.0,True
+C_or_construct,C – OR construct,f1,Kruskal-Wallis H,2,237,15.444679,8.5e-05,epsilon_squared,0.061467,True,0.00017,True
+D_routing_invisible,D – Routing / invisible transitions,f1,Kruskal-Wallis H,2,237,1.247552,0.264021,epsilon_squared,0.001053,False,0.315181,False
+E_optional_tasks,E – Optional tasks,f1,Kruskal-Wallis H,2,237,1.008841,0.315181,epsilon_squared,3.8e-05,False,0.315181,False
+F_duplicate_tasks,F – Duplicate tasks,f1,Kruskal-Wallis H,2,237,8.791354,0.003027,epsilon_squared,0.033155,True,0.00454,True

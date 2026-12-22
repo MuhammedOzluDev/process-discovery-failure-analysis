@@ -1,0 +1,12 @@
+{
+  "pm4py_version": "2.7.23.3",
+  "python_version": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "metric_mode": "fast",
+  "per_log_timeout_seconds": 60,
+  "active_algorithms": [
+    "inductive"
+  ],
+  "random_seed": 42,
+  "execution_timestamp": "2026-08-04T08:36:00.390266+00:00"
+}

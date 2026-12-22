@@ -1,0 +1,6 @@
+metric,test,n_groups,n_total,statistic,p_value,effect_name,effect,significant
+fitness,Kruskal-Wallis H,3,237,1.207821,0.54667,epsilon_squared,-0.003385,False
+precision,Kruskal-Wallis H,3,237,4.077046,0.130221,epsilon_squared,0.008876,False
+generalization,Kruskal-Wallis H,3,237,41.232931,0.0,epsilon_squared,0.167662,True
+simplicity,Kruskal-Wallis H,3,237,65.70107,0.0,epsilon_squared,0.272227,True
+f1,Kruskal-Wallis H,3,237,4.061259,0.131253,epsilon_squared,0.008809,False

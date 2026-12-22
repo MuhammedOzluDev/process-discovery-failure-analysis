@@ -1,0 +1,6 @@
+metric,n,test,statistic,p_value,normal,decision,justification
+fitness,237,Shapiro-Wilk,0.064755,0.0,False,non-parametric,p <  0.05 → normality rejected → Kruskal-Wallis
+precision,237,Shapiro-Wilk,0.856653,0.0,False,non-parametric,p <  0.05 → normality rejected → Kruskal-Wallis
+generalization,237,Shapiro-Wilk,0.884692,0.0,False,non-parametric,p <  0.05 → normality rejected → Kruskal-Wallis
+simplicity,237,Shapiro-Wilk,0.803664,0.0,False,non-parametric,p <  0.05 → normality rejected → Kruskal-Wallis
+f1,237,Shapiro-Wilk,0.909336,0.0,False,non-parametric,p <  0.05 → normality rejected → Kruskal-Wallis
